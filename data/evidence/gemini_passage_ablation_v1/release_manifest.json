@@ -1,0 +1,91 @@
+{
+  "accounting": {
+    "main": {
+      "failed_terminal": 24,
+      "logical_calls": 561,
+      "succeeded_valid": 537,
+      "wire_attempts": 570
+    },
+    "preflight": {
+      "excluded_from_analysis": true,
+      "logical_calls": 3,
+      "succeeded_valid": 3,
+      "wire_attempts": 3
+    }
+  },
+  "evidence_class": "fresh prompt intervention on a retrospectively selected HybridQA cohort",
+  "files": {
+    "analysis_summary.json": {
+      "bytes": 8703,
+      "sha256": "3618979295cf7b12a445c2648ee592f899b76e118c9bf8b9c012483f5e92a9a6"
+    },
+    "batch_claims.json": {
+      "bytes": 645,
+      "sha256": "f67ac6068a6c4652bc8996681876a8324fba28dd9391f81a2c06df597c04b602"
+    },
+    "cohort.json": {
+      "bytes": 1218,
+      "sha256": "1934d249fd1834a77b22872b3348437b30416fda55ac371c75489248d9f4b117"
+    },
+    "executed_protocol.json": {
+      "bytes": 2241,
+      "sha256": "61f6fa89f7f65511501aafce0409e9381c071b0540ae965a220c2d1af3f6110f"
+    },
+    "execution_route_config.json": {
+      "bytes": 537,
+      "sha256": "9409838c3772fcdc0ea22f39e9f21da70ffcf66bfdf90deedb6961941f0508b5"
+    },
+    "main_results.jsonl": {
+      "bytes": 5798602,
+      "records": 561,
+      "sha256": "9f66e67c179b7e9037af46159ca9512e68d41d0415cf0e23821646251a8edb5a"
+    },
+    "preflight_marker.json": {
+      "bytes": 526,
+      "sha256": "969518bf9f672a729a79af43ca14912067d9c360383f09f6b910e272f0d0ded2"
+    },
+    "preflight_results.jsonl": {
+      "bytes": 23835,
+      "records": 3,
+      "sha256": "a718cbaff59fa83e8b6753e13382ff336738760b2ec7cd63ae5eb1479394d9e6"
+    },
+    "source_items.jsonl": {
+      "bytes": 1701369,
+      "records": 64,
+      "sha256": "5e54ef3085e5de859164c080fadc7f8a92d2b24afaf55d74b4fbd8c9a1e8b71b"
+    },
+    "tasks.jsonl": {
+      "bytes": 5328660,
+      "records": 561,
+      "sha256": "a6d0296731e9257b182161b26a965978f3b54c0bb493b1066e585c582710d5dd"
+    }
+  },
+  "projection": {
+    "included": [
+      "canonical task and request hashes",
+      "visible request content",
+      "parser-visible model outputs and provider error envelopes",
+      "all terminal statuses and wire-attempt counts",
+      "model route and token fields",
+      "SHA-256 bindings to source result records and request and response bodies"
+    ],
+    "omitted": [
+      "response and request identifiers",
+      "timestamps and latency measurements",
+      "HTTP headers and encoded wire bodies",
+      "machine, SDK, network, and account metadata",
+      "hidden reasoning payloads"
+    ],
+    "record_schema": "gemini_passage_ablation_public_result_v2"
+  },
+  "release_id": "gemini_passage_ablation_v1",
+  "replay": {
+    "credentials_required": false,
+    "network_required": false,
+    "path": "code/analysis/recompute_gemini_passage_ablation.py",
+    "sha256": "cbd55bd03660a0693b4838bfd7444f68f25e58ff67a1e3feb6549b4687ec59f4",
+    "third_party_packages_required": false
+  },
+  "schema_version": 2,
+  "status": "complete"
+}
